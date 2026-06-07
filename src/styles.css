@@ -1,0 +1,12 @@
+/* ============================================================
+   react-agent-yi — Global Styles Entry
+   Architecture: tokens → colors → base → layout → components → animations → themes
+   ============================================================ */
+
+@import './styles/tokens.css';
+@import './styles/colors-light.css';
+@import './styles/base.css';
+@import './styles/layout.css';
+@import './styles/components.css';
+@import './styles/animations.css';
+@import './styles/themes.css';

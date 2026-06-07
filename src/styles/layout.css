@@ -1,0 +1,405 @@
+/* ============================================================
+   Layout — Page Shell, Sidebar, Main Area, Grids
+   Generous spacing for breathing room between modules
+   ============================================================ */
+
+.yuan-agent-page {
+  min-height: 100vh;
+  height: 100vh;
+  background: radial-gradient(ellipse at 50% 0%, var(--color-primary-soft), transparent 50%);
+  overflow: hidden;
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar-shell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100vh;
+  padding: var(--space-4) var(--space-3);
+  background: var(--color-sidebar-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border-right: 1px solid var(--color-sidebar-border);
+  overflow: hidden;
+  transition: background-color var(--duration-slow) var(--ease-in-out);
+}
+
+.sidebar-divider {
+  height: 1px;
+  margin: 0 var(--space-2);
+  background: var(--color-border-light);
+  flex-shrink: 0;
+}
+
+.sidebar-branding {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-copy {
+  min-width: 0;
+}
+
+.sidebar-overline {
+  display: none;
+}
+
+.sidebar-branding h2 {
+  font-size: var(--text-base);
+  font-weight: var(--font-bold);
+  color: var(--color-text);
+}
+
+.brand-subline {
+  display: none;
+}
+
+/* ---------- Logo ---------- */
+.logo-glyph {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, #059669, #10b981);
+  box-shadow: 0 0 12px rgba(5, 150, 105, 0.25);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.logo-core {
+  position: relative;
+  z-index: 2;
+  color: var(--color-white);
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+}
+
+.logo-orbit {
+  position: absolute;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.logo-orbit-a {
+  top: 8px;
+  right: 7px;
+  width: 10px;
+  height: 10px;
+}
+
+.logo-orbit-b {
+  left: 6px;
+  bottom: 7px;
+  width: 7px;
+  height: 7px;
+  opacity: 0.75;
+}
+
+/* ---------- Sidebar Navigation ---------- */
+.sidebar-nav {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.sidebar-footer {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding: var(--space-4) var(--space-2) 0;
+  background: linear-gradient(180deg, transparent, var(--color-sidebar-bg) 30%);
+}
+
+/* ---------- Sidebar Panels ---------- */
+.session-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+.knowledge-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.session-list,
+.knowledge-list {
+  display: grid;
+  gap: 2px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-right: var(--space-1);
+}
+
+.session-list {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.knowledge-list {
+  max-height: 140px;
+}
+
+/* ---------- Main Area ---------- */
+.main-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: var(--space-4);
+  height: 100vh;
+  min-height: 0;
+  padding: var(--space-4) var(--space-8) var(--space-5);
+  overflow: hidden;
+}
+
+.conversation-scroller {
+  padding: var(--space-4) var(--space-6);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* ---------- Topbar ---------- */
+.topbar-shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-1) 0;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.topbar-title-group {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.topbar-title-group h1 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  white-space: nowrap;
+}
+
+.topbar-title-group p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-left: auto;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+/* ---------- Conversation Area ---------- */
+.conversation-shell {
+  min-height: 0;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.conversation-scroller,
+.conversation-empty {
+  height: 100%;
+}
+
+.conversation-scroller {
+  padding: var(--space-6) var(--space-8);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.conversation-empty {
+  display: grid;
+  place-items: center;
+  padding: var(--space-8);
+}
+
+/* ---------- Empty Hero ---------- */
+.empty-hero {
+  max-width: 600px;
+  text-align: center;
+  padding: var(--space-6);
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: 100px;
+  margin-bottom: var(--space-6);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border: 1px solid var(--color-primary-light);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: var(--font-semibold);
+}
+
+.empty-hero h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: var(--font-bold);
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-4);
+  line-height: 1.2;
+}
+
+.empty-hero p {
+  max-width: 460px;
+  margin: 0 auto;
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+}
+
+/* ---------- Mobile ---------- */
+.mobile-mask {
+  display: none;
+}
+
+.mobile-only,
+.desktop-hidden {
+  display: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1080px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar-shell {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: var(--z-sidebar);
+    width: min(88vw, 340px);
+    transform: translateX(-102%);
+    transition: transform 0.28s var(--ease-out);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar-shell.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .mobile-mask {
+    position: fixed;
+    inset: 0;
+    z-index: calc(var(--z-sidebar) - 1);
+    display: block;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(2px);
+  }
+
+  .main-shell {
+    padding: var(--space-4) var(--space-5) var(--space-5);
+    gap: var(--space-4);
+  }
+
+  .conversation-scroller {
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .mobile-only,
+  .desktop-hidden {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 720px) {
+  .main-shell {
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4) var(--space-4);
+  }
+
+  .conversation-scroller {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .topbar-shell,
+  .topbar-right {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .topbar-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .topbar-shell {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .message-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    padding: var(--space-4) 0;
+  }
+
+  .avatar-dot {
+    width: 34px;
+    height: 34px;
+  }
+
+  .empty-hero {
+    padding: var(--space-4) var(--space-2);
+  }
+
+  .empty-hero h2 {
+    font-size: 1.6rem;
+  }
+
+  .composer-shell {
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-lg);
+  }
+}

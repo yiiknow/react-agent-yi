@@ -1,0 +1,94 @@
+/* ============================================================
+   Light Theme Colors — Mint Green / Fresh & Bright
+   Source: ui-ux-pro-max "Grocery & Shopping List" palette
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* Primitive */
+  --color-white: #ffffff;
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+
+  /* Mint/Teal scale */
+  --color-teal-50: #ecfdf5;
+  --color-teal-100: #d1fae5;
+  --color-teal-200: #a7f3d0;
+  --color-teal-400: #34d399;
+  --color-teal-500: #10b981;
+  --color-teal-600: #059669;
+  --color-teal-700: #047857;
+
+  /* Amber scale */
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-400: #fbbf24;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+
+  /* Semantic */
+  --color-primary: var(--color-teal-600);
+  --color-primary-hover: var(--color-teal-700);
+  --color-primary-light: var(--color-teal-200);
+  --color-primary-soft: var(--color-teal-50);
+  --color-accent: var(--color-amber-500);
+  --color-accent-hover: var(--color-amber-600);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-amber-500);
+  --color-danger: var(--color-red-500);
+  --color-danger-hover: var(--color-red-600);
+
+  /* Surfaces */
+  --color-bg: #ecfdf5;
+  --color-bg-elevated: var(--color-white);
+  --color-surface: var(--color-white);
+  --color-surface-hover: var(--color-teal-50);
+  --color-surface-muted: #f0fdf6;
+
+  /* Sidebar */
+  --color-sidebar-bg: rgba(255, 255, 255, 0.75);
+  --color-sidebar-border: rgba(5, 150, 105, 0.12);
+
+  /* Text */
+  --color-text: var(--color-slate-800);
+  --color-text-secondary: var(--color-slate-500);
+  --color-text-muted: var(--color-slate-400);
+  --color-text-inverse: var(--color-white);
+
+  /* Borders */
+  --color-border: #d1fae5;
+  --color-border-light: #e6f7ef;
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-blur: 16px;
+
+  /* Scrollbar */
+  --scrollbar-track: #f0fdf6;
+  --scrollbar-thumb: #a7f3d0;
+  --scrollbar-thumb-hover: #6ee7b7;
+
+  /* Code */
+  --code-bg: #f6f8fa;
+  --code-text: #1f2328;
+  --hl-keyword: #cf222e;
+  --hl-string: #0a3069;
+  --hl-comment: #6e7781;
+  --hl-number: #0550ae;
+  --hl-function: #8250df;
+  --hl-variable: #953800;
+}

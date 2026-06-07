@@ -1,0 +1,19 @@
+/* ============================================================
+   Themes — Dark mode override entry point
+   Imports color variables for dark theme via [data-theme="dark"]
+   ============================================================ */
+
+@import './colors-dark.css';
+
+/* Smooth theme transition on root elements */
+html,
+body,
+#root,
+.sidebar-shell,
+.main-shell,
+.composer-shell,
+.conversation-shell {
+  transition: background-color var(--duration-slow) var(--ease-in-out),
+              color var(--duration-slow) var(--ease-in-out),
+              border-color var(--duration-slow) var(--ease-in-out);
+}
